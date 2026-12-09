@@ -1,5 +1,5 @@
 {
-    "version":  "1.70",
+    "version":  "1.71",
     "url":  "https://github.com/youuoypi/christie-1dlp-update/releases/latest/download/Christie-1DLP-Conductor-Setup.exe",
-    "notes":  "新增 GS 系列老机型扫描发现：支持只公告 _http 的投影机（DWU850-GS 实测）；型号经 PJLink INF2 回填，序列号经内置网页 CGI 兜底。"
+    "notes":  "扫描到非 1DLP 型号（如 3DLP Roadster）时明确标记不支持并禁止添加，防止误选 1DLP 型号套用错误命令；后端同步拦截。"
 }
